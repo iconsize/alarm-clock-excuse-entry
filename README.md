@@ -4,10 +4,11 @@
 
 # Alarm Clock Excuse Entry
 
-One line of excuse from an alarm clock that rang twice and
-filed it under snooze, submitted for the make.fun bounty:
+A single line of excuse from an alarm clock that rang twice,
+saw how peaceful you looked, and filed it under snooze —
+entered in the make.fun bounty:
 https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b
 
-Run `python3 main.py` and it drops the excuse into
-`/output/entry.txt` (set `OUTPUT_DIR` to send it somewhere
-else while testing).
+Running `python3 main.py` writes the line to
+`/output/entry.txt`; set `OUTPUT_DIR` to redirect it while
+testing locally.
